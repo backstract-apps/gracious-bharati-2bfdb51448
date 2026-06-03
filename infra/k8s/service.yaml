@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gracious-bharati-2bfdb51448-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: gracious-bharati-2bfdb51448
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
